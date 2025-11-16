@@ -1,0 +1,208 @@
+/* Tipografia e base */
+body {
+    font-family: 'Barlow', sans-serif;
+    background-color: #f2f7fa;
+    color: #013b5a;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Títulos */
+h1, h2 {
+    color: #3498db; /* azul mais suave */
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* Container principal */
+.container {
+    padding: 0 10px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #3498db;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.navbar .nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #dceffc;
+}
+
+/* Tabela */
+.table {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table th {
+    background-color: #3498db;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-weight: 500;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.table td {
+    padding: 12px;
+    vertical-align: middle;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+}
+
+/* Formulário */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 16px;
+    color: #013b5a;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #f9fcfe;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .navbar-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-menu {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navbar .nav-link {
+        padding: 6px 0;
+    }
+
+    .btn {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+}
